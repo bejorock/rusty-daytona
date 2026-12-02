@@ -1,0 +1,14 @@
+rusty-daytona
+
+This is an unofficial Rust port of portions of the Daytona Python v2 SDK.
+Upstream: https://github.com/daytona/clients/tree/7559e8fccd41458acce94f3f6c04b318a8c12511
+The port changes the language, API surface, and implementation behavior. It
+uses the upstream SDK and API contracts, not the upstream AGPL-licensed CLI.
+
+Upstream attribution:
+
+Daytona
+Copyright the various Daytona software authors.
+
+The initial developer of the software is Daytona Platforms, Inc. (https://daytona.io).
+Copyright Daytona Platforms, Inc. All Rights Reserved.
